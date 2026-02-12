@@ -1,0 +1,279 @@
+{
+  "info": {
+    "_postman_id": "977d8de6-c622-4a8d-b35a-eb95302cda4c",
+    "name": "Conference API (Apigee) - test-env",
+    "description": "API for Apigee: API to get details and agenda for the POST/CON 2025 conference",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "get Post Con2025Details",
+      "id": "9497ad52-96cb-4780-9a03-24883cb7ab6b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"token\": \"string\"\n}",
+          "options": {
+            "raw": {
+              "headerFamily": "json",
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/conference/details",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "conference",
+            "details"
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "86398bdb-fdff-414a-9763-1c502a09e6d3",
+          "name": "200 response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"string\"\n}",
+              "options": {
+                "raw": {
+                  "headerFamily": "json",
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/conference/details",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "conference",
+                "details"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "responseTime": null,
+          "body": "{\n  \"date\": \"2011-08-05\",\n  \"topics\": [\n    \"string\",\n    \"string\"\n  ],\n  \"name\": \"string\",\n  \"description\": \"string\",\n  \"location\": \"string\"\n}"
+        },
+        {
+          "id": "62547368-6712-4da8-b0c2-1e0ea88f97e6",
+          "name": "400 response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"string\"\n}",
+              "options": {
+                "raw": {
+                  "headerFamily": "json",
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/conference/details",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "conference",
+                "details"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "text",
+          "header": [],
+          "cookie": [],
+          "responseTime": null,
+          "body": null
+        },
+        {
+          "id": "094d06b5-b25f-4125-aa61-bd09dbbc0a2d",
+          "name": "500 response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"token\": \"string\"\n}",
+              "options": {
+                "raw": {
+                  "headerFamily": "json",
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/conference/details",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "conference",
+                "details"
+              ]
+            }
+          },
+          "status": "Internal Server Error",
+          "code": 500,
+          "_postman_previewlanguage": "text",
+          "header": [],
+          "cookie": [],
+          "responseTime": null,
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "get Post Con2025Agenda",
+      "id": "7a68daec-40ae-4536-968d-a1576c5ea595",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/conference/agenda",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "conference",
+            "agenda"
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "429ead42-699f-4778-bdab-64b689beaf30",
+          "name": "200 response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/conference/agenda",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "conference",
+                "agenda"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "responseTime": null,
+          "body": "{\n  \"agenda\": [\n    {\n      \"speaker\": \"string\",\n      \"location\": \"string\",\n      \"time\": \"string\",\n      \"title\": \"string\"\n    },\n    {\n      \"speaker\": \"string\",\n      \"location\": \"string\",\n      \"time\": \"string\",\n      \"title\": \"string\"\n    }\n  ]\n}"
+        },
+        {
+          "id": "0f7f7e98-2119-420b-ac1f-86c56c3f7d19",
+          "name": "500 response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/conference/agenda",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "conference",
+                "agenda"
+              ]
+            }
+          },
+          "status": "Internal Server Error",
+          "code": 500,
+          "_postman_previewlanguage": "text",
+          "header": [],
+          "cookie": [],
+          "responseTime": null,
+          "body": null
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "basePath",
+      "value": "Conference-Development"
+    },
+    {
+      "key": "baseUrl",
+      "value": "https://ptwuktvwa6.execute-api.us-east-1.amazonaws.com/{{basePath}}"
+    }
+  ]
+}

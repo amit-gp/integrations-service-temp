@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "e5dcdb3b-1c4c-4e87-aeb6-d35f4757d2c3"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Conference API (Apigee) - test-env.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
